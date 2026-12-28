@@ -8,7 +8,7 @@ Skill para agentes de IA (Claude Code e Codex) que editam e dublam vídeo em por
 
 [Assistir ao trecho dublado, 1min24](demo/demonstracao-dublagem.mp4). São duas pessoas, com duas vozes sintéticas. O arquivo traz só as vozes: a música original é comercial e ficou de fora, junto com o som ambiente.
 
-O vídeo completo ainda não foi publicado. O link entra aqui quando estiver no canal Pro Makers, no YouTube.
+O vídeo completo, de 35 minutos, está no canal Pro Makers: [Uma casa no deserto do México | Parte 1](https://youtu.be/nF_l7O4xrKc).
 
 ## O que ela faz
 

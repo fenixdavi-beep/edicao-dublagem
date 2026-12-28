@@ -48,3 +48,9 @@ As instruções funcionam sozinhas. As ferramentas precisam de `ffmpeg` e Python
 Imagens de ["I Bought Land & Built a House In Mexico (Start to Finish)"](https://www.youtube.com/watch?v=ZJ6JowtLsB0), do canal [Vanwives](https://www.youtube.com/channel/UCtf6aq_atnqF6shEam6m1sQ), publicado no YouTube com a [licença Creative Commons Atribuição](https://support.google.com/youtube/answer/2797468?hl=pt-BR).
 
 O que mudou: trecho recortado, imagem reduzida, som original retirado, falas adaptadas para o português e dubladas com voz sintética. As autoras do vídeo não participaram desta versão nem a aprovaram.
+
+## Licença
+
+A skill, com suas instruções e ferramentas, usa a [licença MIT](LICENSE): pode usar, modificar e distribuir, inclusive comercialmente, mantendo o aviso de autoria.
+
+A pasta `demo` fica fora da MIT. As imagens são do canal Vanwives e seguem a licença indicada nos créditos acima.
